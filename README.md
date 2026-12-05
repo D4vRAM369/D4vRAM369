@@ -38,14 +38,14 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 
 <table>
 <tr><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/OurSecret-Linux-port"><img src="assets/card-oursecret-en.svg" width="100%" alt="OurSecret-Linux port"></a>
+<a href="https://github.com/D4vRAM369/FeedVault"><img src="assets/card-feedvault-en.svg" width="100%" alt="FeedVault"></a>
 <p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/OurSecret-Linux-port?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/OurSecret-Linux-port?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
-<img src="https://img.shields.io/badge/License-MIT-FFB000?style=flat-square&labelColor=0E0B16" alt="License: MIT">
+<img src="https://img.shields.io/github/stars/D4vRAM369/FeedVault?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/FeedVault?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
+<img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
 </p>
-<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/AES--256--GCM-0E0B16?style=flat-square&logo=letsencrypt&logoColor=FFB000" alt="AES-256-GCM"> <img src="https://img.shields.io/badge/Argon2id-0E0B16?style=flat-square&logo=bitwarden&logoColor=FFB000" alt="Argon2id"></p>
-<p><b>Why it exists:</b> Years ago, when I was first learning steganography on Windows, I used the original <i>OurSecret</i>; today it is discontinued and lacks modern security.<br><b>What I built:</b> A clean-room reimplementation from scratch in Rust for Linux (as well as Windows and macOS), with a CLI, a bilingual (<code>EN</code>/<code>ES</code>) Tauri GUI, modern crypto (Argon2id + BLAKE2b + AES-256-GCM), and <code>append</code> / <code>lsb</code> (±1 matching) modes. It shares zero code or format with the original — only the inspiration.</p>
+<p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/WorkManager-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="WorkManager"></p>
+<p><b>The problem:</b> The posts I saved got lost in the Saved lists of every network, and some disappeared along with their accounts.<br><b>What I built:</b> Share a post from any of 11 networks and FeedVault keeps a full offline copy on your phone: text, images and video. Categories, tags, full-text search and Marea, which brings back a few forgotten saves each day. No account, no server, no tracking.</p>
 
 </td><td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/Mirlo-desktop"><img src="assets/card-mirlo-en.svg" width="100%" alt="Mirlo"></a>
@@ -81,15 +81,15 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 
 </td></tr>
 <tr><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/AllowancePrivacy"><img src="assets/card-allowance-privacy-en.svg" width="100%" alt="Allowance Privacy"></a>
+<a href="https://github.com/D4vRAM369/OurSecret-Linux-port"><img src="assets/card-oursecret-en.svg" width="100%" alt="OurSecret-Linux port"></a>
 <p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/AllowancePrivacy?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/AllowancePrivacy?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
-<img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
+<img src="https://img.shields.io/github/stars/D4vRAM369/OurSecret-Linux-port?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/OurSecret-Linux-port?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
+<img src="https://img.shields.io/badge/License-MIT-FFB000?style=flat-square&labelColor=0E0B16" alt="License: MIT">
 </p>
-<p><img src="https://img.shields.io/badge/Flutter-0E0B16?style=flat-square&logo=flutter&logoColor=FFB000" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0E0B16?style=flat-square&logo=dart&logoColor=FFB000" alt="Dart"> <img src="https://img.shields.io/badge/Android-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="Android"></p>
-<p><b>What I was missing:</b> I love how minimal Allowance is, but it had no privacy features for something as sensitive as my finances.<br><b>What I added:</b> A fork with PIN and fingerprint auto-lock, amounts hidden as ••••, AES-256 encrypted backups and no internet permission or telemetry.</p>
-<sub>Fork of <a href="https://github.com/jameskokoska/Allowance">Allowance</a> by James Kokoska</sub>
+<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/AES--256--GCM-0E0B16?style=flat-square&logo=letsencrypt&logoColor=FFB000" alt="AES-256-GCM"> <img src="https://img.shields.io/badge/Argon2id-0E0B16?style=flat-square&logo=bitwarden&logoColor=FFB000" alt="Argon2id"></p>
+<p><b>Why it exists:</b> Years ago, when I was first learning steganography on Windows, I used the original <i>OurSecret</i>; today it is discontinued and lacks modern security.<br><b>What I built:</b> A clean-room reimplementation from scratch in Rust for Linux (as well as Windows and macOS), with a CLI, a bilingual (<code>EN</code>/<code>ES</code>) Tauri GUI, modern crypto (Argon2id + BLAKE2b + AES-256-GCM), and <code>append</code> / <code>lsb</code> (±1 matching) modes. It shares zero code or format with the original — only the inspiration.</p>
+
 </td><td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/WhatsMicFix"><img src="assets/card-whatsmicfix.svg" width="100%" alt="WhatsMicFix"></a>
 <p>
@@ -105,9 +105,10 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 </table>
 
 <details open>
-<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+25 more</sub></summary>
+<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+26 more</sub></summary>
 <br>
 
+- **[Allowance Privacy](https://github.com/D4vRAM369/AllowancePrivacy)** <img src="https://img.shields.io/github/stars/D4vRAM369/AllowancePrivacy?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Fork of [Allowance](https://github.com/jameskokoska/Allowance) by James Kokoska with PIN and fingerprint auto-lock, amounts hidden as ••••, AES-256 encrypted backups and no internet permission or telemetry.
 - **[SendWithMirlo for X](https://github.com/D4vRAM369/sendwithmirlo-for-x-twitter)** <img src="https://img.shields.io/github/stars/D4vRAM369/sendwithmirlo-for-x-twitter?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — LSPatch/LSPosed module that adds a "Send to Mirlo" button to X's Android share sheet and syncs saved posts to Mirlo desktop via Syncthing.
 - **[InSalud](https://github.com/D4vRAM369/InSalud)** <img src="https://img.shields.io/github/stars/D4vRAM369/InSalud?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Civic health-advocacy platform for Gran Canaria (SCS): anonymous reports, a public list by health centre and legal guidance to the right body, never asking for ID or Cl@ve. [Try it](https://insalud-lpgc.vercel.app).
 - **[Musical DNA](https://github.com/D4vRAM369/musical-dna_spicetify)** <img src="https://img.shields.io/github/stars/D4vRAM369/musical-dna_spicetify?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Spicetify extension that shows what defines your taste and suggests songs with a small multi-armed bandit recommender that learns from your history. Every suggestion explains why it is there. 100% local.
