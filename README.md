@@ -24,7 +24,7 @@
 
 Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by building: when I see a problem, I write the tool that fixes it — Android apps, scripts, bots and desktop apps. Almost everything I make is open source, local and tracking-free.
 
-> *"What I love about programming: if there's an error, it's always human."*
+> *"If you set your mind to it, you can achieve anything."*
 
 - **How I learn:** Constant practice, theory when needed, AI as a personal guide.
 - **Systems:** GNU/Linux · Windows · Android
