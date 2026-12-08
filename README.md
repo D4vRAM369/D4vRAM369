@@ -55,7 +55,7 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 <img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/Glance-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="Glance"></p>
-<p><b>The problem:</b> Medication apps are usually built around fixed schedules and alarms. I take medication as needed and wanted to understand my own patterns without being judged by adherence scores.<br><b>What I built:</b> A one-tap dose log with a 24-hour clock, detailed statistics, customizable home-screen widgets, notification shortcuts, optional reminders and local backups. Designed around privacy and personal autonomy. No internet permission, no accounts, no ads.</p>
+<p><b>The problem:</b> Medication apps usually revolve around fixed schedules and alarms. I take medication as needed and wanted to understand my own patterns without any scoring or irrelevant information.<br><b>What I built:</b> A one-tap medication log with a 24-hour clock, featuring detailed statistics, a customizable widget, quick entry from notifications, optional reminders, and local backups. Designed with privacy and personal autonomy in mind. No internet permission required, no accounts, no ads.</p>
 </td>
 </tr>
 <tr>
