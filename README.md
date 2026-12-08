@@ -244,8 +244,6 @@ If any of my tools saved you time, you can buy me a coffee. It keeps the PBL dae
 
 </details>
 
-<p align="center"><sub><code>[WARN] If you find a bug, it's human. Thanks for stopping by.</code></sub></p>
-
 <br/>
 
 <div align="center">
