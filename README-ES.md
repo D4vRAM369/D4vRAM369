@@ -38,7 +38,8 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 <br>
 
 <table>
-<tr><td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/FeedVault"><img src="assets/card-feedvault.svg" width="100%" alt="FeedVault"></a>
 <p>
 <img src="https://img.shields.io/github/stars/D4vRAM369/FeedVault?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
@@ -47,29 +48,8 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/WorkManager-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="WorkManager"></p>
 <p><b>El problema:</b> Los posts que guardaba se perdían en las listas de «Guardados» de cada red, y algunos desaparecían con sus cuentas.<br><b>Lo que hice:</b> Compartes un post de cualquiera de 11 redes y FeedVault guarda una copia completa sin conexión en el móvil: texto, imágenes y vídeo. Categorías, etiquetas, búsqueda de texto completo y Marea, que cada día te devuelve unos cuantos guardados olvidados. Sin cuenta, sin servidor, sin rastreo.</p>
-
-</td><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/Mirlo-desktop"><img src="assets/card-mirlo.svg" width="100%" alt="Mirlo"></a>
-<p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&label=actualizado" alt="last commit">
-<img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
-</p>
-<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/Svelte-0E0B16?style=flat-square&logo=svelte&logoColor=FFB000" alt="Svelte"> <img src="https://img.shields.io/badge/SQLite-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="SQLite"></p>
-<p><b>El problema:</b> Muchas veces quería conservar fuera de Twitter los posts que metía en Guardados y organizarlos mejor, sin perder sus fotos y vídeos.<br><b>Lo que hice:</b> Un vault inspirado en <a href="https://github.com/D4vRAM369/ThreadsVault-desktop">ThreadsVault-desktop</a>, pero para X/Twitter: guarda en tu disco el texto, las fotos y los vídeos, con colecciones, etiquetas e importación y exportación.</p>
-
-</td></tr>
-<tr><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/ProfesorIA"><img src="assets/card-profesoria.svg" width="100%" alt="ProfesorIA"></a>
-<p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16&label=actualizado" alt="last commit">
-<img src="https://img.shields.io/github/license/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16" alt="license">
-</p>
-<p><img src="https://img.shields.io/badge/Claude%20Code-0E0B16?style=flat-square&logo=anthropic&logoColor=FFB000" alt="Claude Code"> <img src="https://img.shields.io/badge/Python-0E0B16?style=flat-square&logo=python&logoColor=FFB000" alt="Python"> <img src="https://img.shields.io/badge/Markdown-0E0B16?style=flat-square&logo=markdown&logoColor=FFB000" alt="Markdown"></p>
-<p><b>El problema:</b> Programaba con IA, el código funcionaba… y no entendía lo que había construido. Parar a preguntar cada línea mataba el ritmo.<br><b>Lo que hice:</b> Una skill para Claude Code que deja una nota corta por concepto usando tu propio código, recuerda lo que ya sabes y tiene 3 personalidades de profe. Sin HelloWorld ni quizzes.</p>
-
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/PillMate"><img src="assets/card-pillmate.svg" width="100%" alt="PillMate"></a>
 <p>
 <img src="https://img.shields.io/github/stars/D4vRAM369/PillMate?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
@@ -78,10 +58,33 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/Glance-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="Glance"></p>
-<p><b>El problema:</b> Las apps de medicación son pastilleros con alarmas; yo tomo medicación a demanda y quería ver mi patrón.<br><b>Lo que hice:</b> Un registro de tomas en un toque con un reloj de 24 horas que muestra tu ritmo. Sin permiso de internet, sin cuentas, sin anuncios.</p>
-
-</td></tr>
-<tr><td width="50%" valign="top">
+<p><b>El problema:</b> Las apps de medicación suelen girar en torno a horarios fijos y alarmas. Yo tomo medicación a demanda y quería entender mis propios patrones sin ningún tipo de puntuación o información no relevante.<br><b>Lo que hice:</b> Un registro de tomas en un toque con un reloj de 24 horas, con estadísticas detalladas, widget personalizable, toma rápida desde notificaciones, recordatorios opcionales y copias de seguridad locales. Diseñada pensando en la privacidad y la autonomía personal. Sin permiso de internet, sin cuentas, sin anuncios.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/D4vRAM369/ProfesorIA"><img src="assets/card-profesoria.svg" width="100%" alt="ProfesorIA"></a>
+<p>
+<img src="https://img.shields.io/github/stars/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16&label=actualizado" alt="last commit">
+<img src="https://img.shields.io/github/license/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16" alt="license">
+</p>
+<p><img src="https://img.shields.io/badge/Claude%20Code-0E0B16?style=flat-square&logo=anthropic&logoColor=FFB000" alt="Claude Code"> <img src="https://img.shields.io/badge/Python-0E0B16?style=flat-square&logo=python&logoColor=FFB000" alt="Python"> <img src="https://img.shields.io/badge/Markdown-0E0B16?style=flat-square&logo=markdown&logoColor=FFB000" alt="Markdown"></p>
+<p><b>El problema:</b> Programaba con IA, el código funcionaba… y no entendía lo que había construido. Parar a preguntar cada línea mataba el ritmo.<br><b>Lo que hice:</b> Una skill para Claude Code que deja una nota corta por concepto usando tu propio código, recuerda lo que ya sabes y tiene 3 personalidades de profe. Sin HelloWorld ni quizzes.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/D4vRAM369/Mirlo-desktop"><img src="assets/card-mirlo.svg" width="100%" alt="Mirlo"></a>
+<p>
+<img src="https://img.shields.io/github/stars/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&label=actualizado" alt="last commit">
+<img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
+</p>
+<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/Svelte-0E0B16?style=flat-square&logo=svelte&logoColor=FFB000" alt="Svelte"> <img src="https://img.shields.io/badge/SQLite-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="SQLite"></p>
+<p><b>El problema:</b> Muchas veces quería conservar fuera de Twitter los posts que metía en Guardados y organizarlos mejor, sin perder sus fotos y vídeos.<br><b>Lo que hice:</b> Un vault inspirado en <a href="https://github.com/D4vRAM369/ThreadsVault-desktop">ThreadsVault-desktop</a>, pero para X/Twitter: guarda en tu disco el texto, las fotos y los vídeos, con colecciones, etiquetas e importación y exportación.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/OurSecret-Linux-port"><img src="assets/card-oursecret.svg" width="100%" alt="OurSecret-Linux port"></a>
 <p>
 <img src="https://img.shields.io/github/stars/D4vRAM369/OurSecret-Linux-port?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
@@ -90,8 +93,8 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 </p>
 <p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/AES--256--GCM-0E0B16?style=flat-square&logo=letsencrypt&logoColor=FFB000" alt="AES-256-GCM"> <img src="https://img.shields.io/badge/Argon2id-0E0B16?style=flat-square&logo=bitwarden&logoColor=FFB000" alt="Argon2id"></p>
 <p><b>¿Por qué existe?</b> Hace años, cuando empezaba a trastear con esteganografía en Windows, usaba mucho el <i>OurSecret</i> original; hoy lleva tiempo discontinuado y sin soporte moderno.<br><b>Qué hice:</b> Una reimplementación <i>clean-room</i> desde cero en Rust para Linux (además de Windows y macOS), con CLI y GUI Tauri bilingüe (<code>ES</code>/<code>EN</code>), criptografía actual (Argon2id + BLAKE2b + AES-256-GCM) y modos <code>append</code> y <code>lsb</code> (±1 matching). No comparte código ni formato con el original: solo la inspiración.</p>
-
-</td><td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/WhatsMicFix"><img src="assets/card-whatsmicfix.svg" width="100%" alt="WhatsMicFix"></a>
 <p>
 <img src="https://img.shields.io/github/stars/D4vRAM369/WhatsMicFix?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
@@ -100,9 +103,9 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/LSPosed-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="LSPosed"> <img src="https://img.shields.io/badge/Root-0E0B16?style=flat-square&logo=magisk&logoColor=FFB000" alt="Root"></p>
-<p><b>El problema:</b> Los audios de WhatsApp sonaban mal en los Pixel.<br><b>Lo que hice:</b> Un módulo LSPosed con pre-boost de micrófono configurable. Mi primer proyecto publicado.</p>
-
-</td></tr>
+<p><b>El problema:</b> Los audios de WhatsApp se grababan con un volumen de micrófono anormalmente bajo en los Google Pixel afectados, un fallo que persistía en varias versiones de Android sin una solución oficial fiable.<br><b>Lo que hice:</b> Un módulo LSPosed que intercepta en tiempo de ejecución el flujo de audio de <code>AudioRecord</code>, con ganancia configurable (-6 a +12 dB), control automático de ganancia, compresión dinámica, supresión de ruido y protecciones al inicializar la grabación. Sin parchear el APK ni modificar archivos del sistema. Totalmente reversible, probado en Pixel 8 con Android 15/16. Requiere root. Mi primer proyecto de código abierto publicado.</p>
+</td>
+</tr>
 </table>
 
 <details open>
