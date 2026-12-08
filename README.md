@@ -46,19 +46,20 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/WorkManager-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="WorkManager"></p>
 <p><b>The problem:</b> The posts I saved got lost in the Saved lists of every network, and some disappeared along with their accounts.<br><b>What I built:</b> Share a post from any of 11 networks and FeedVault keeps a full offline copy on your phone: text, images and video. Categories, tags, full-text search and Marea, which brings back a few forgotten saves each day. No account, no server, no tracking.</p>
-
-</td><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/Mirlo-desktop"><img src="assets/card-mirlo-en.svg" width="100%" alt="Mirlo"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/D4vRAM369/PillMate"><img src="assets/card-pillmate-en.svg" width="100%" alt="PillMate"></a>
 <p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
+<img src="https://img.shields.io/github/stars/D4vRAM369/PillMate?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/PillMate?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
 <img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
 </p>
-<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/Svelte-0E0B16?style=flat-square&logo=svelte&logoColor=FFB000" alt="Svelte"> <img src="https://img.shields.io/badge/SQLite-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="SQLite"></p>
-<p><b>The problem:</b> I often wanted to keep the posts I saved on Twitter outside the platform and organise them better, without losing their photos and videos.<br><b>What I built:</b> A vault inspired by <a href="https://github.com/D4vRAM369/ThreadsVault-desktop">ThreadsVault-desktop</a>, but for X/Twitter: it saves the text, photos and videos on your disk, with collections, tags, and import/export.</p>
-
-</td></tr>
-<tr><td width="50%" valign="top">
+<p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/Glance-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="Glance"></p>
+<p><b>The problem:</b> Medication apps are usually built around fixed schedules and alarms. I take medication as needed and wanted to understand my own patterns without being judged by adherence scores.<br><b>What I built:</b> A one-tap dose log with a 24-hour clock, detailed statistics, customizable home-screen widgets, notification shortcuts, optional reminders and local backups. Designed around privacy and personal autonomy. No internet permission, no accounts, no ads.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/D4vRAM369/ProfesorIA"><img src="assets/card-profesoria-en.svg" width="100%" alt="ProfesorIA"></a>
 <p>
 <img src="https://img.shields.io/github/stars/D4vRAM369/ProfesorIA?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
@@ -67,17 +68,16 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 </p>
 <p><img src="https://img.shields.io/badge/Claude%20Code-0E0B16?style=flat-square&logo=anthropic&logoColor=FFB000" alt="Claude Code"> <img src="https://img.shields.io/badge/Python-0E0B16?style=flat-square&logo=python&logoColor=FFB000" alt="Python"> <img src="https://img.shields.io/badge/Markdown-0E0B16?style=flat-square&logo=markdown&logoColor=FFB000" alt="Markdown"></p>
 <p><b>The problem:</b> I was coding with AI, the code worked… and I didn't understand what I had built. Stopping to ask about every line killed the flow.<br><b>What I built:</b> A Claude Code skill that leaves one short note per concept using your own code, remembers what you already know and has three teacher personalities. No HelloWorld, no quizzes.</p>
-
-</td><td width="50%" valign="top">
-<a href="https://github.com/D4vRAM369/PillMate"><img src="assets/card-pillmate-en.svg" width="100%" alt="PillMate"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/D4vRAM369/Mirlo-desktop"><img src="assets/card-mirlo-en.svg" width="100%" alt="Mirlo"></a>
 <p>
-<img src="https://img.shields.io/github/stars/D4vRAM369/PillMate?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
-<img src="https://img.shields.io/github/last-commit/D4vRAM369/PillMate?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
+<img src="https://img.shields.io/github/stars/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&logo=github&logoColor=FFB000" alt="stars">
+<img src="https://img.shields.io/github/last-commit/D4vRAM369/Mirlo-desktop?style=flat-square&color=FFB000&labelColor=0E0B16&label=updated" alt="last commit">
 <img src="https://img.shields.io/badge/License-GPLv3-FFB000?style=flat-square&logo=gnu&logoColor=FFB000&labelColor=0E0B16" alt="License: GPLv3">
-
 </p>
-<p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-0E0B16?style=flat-square&logo=jetpackcompose&logoColor=FFB000" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Room-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="Room"> <img src="https://img.shields.io/badge/Glance-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="Glance"></p>
-<p><b>The problem:</b> Medication apps are pillboxes with alarms; I take medication as needed and wanted to see my pattern.<br><b>What I built:</b> A one-tap dose log with a 24-hour clock that shows your rhythm. No internet permission, no accounts, no ads.</p>
+<p><img src="https://img.shields.io/badge/Rust-0E0B16?style=flat-square&logo=rust&logoColor=FFB000" alt="Rust"> <img src="https://img.shields.io/badge/Tauri-0E0B16?style=flat-square&logo=tauri&logoColor=FFB000" alt="Tauri"> <img src="https://img.shields.io/badge/Svelte-0E0B16?style=flat-square&logo=svelte&logoColor=FFB000" alt="Svelte"> <img src="https://img.shields.io/badge/SQLite-0E0B16?style=flat-square&logo=sqlite&logoColor=FFB000" alt="SQLite"></p>
+<p><b>The problem:</b> I often wanted to keep the posts I saved on Twitter outside the platform and organise them better, without losing their photos and videos.<br><b>What I built:</b> A vault inspired by <a href="https://github.com/D4vRAM369/ThreadsVault-desktop">ThreadsVault-desktop</a>, but for X/Twitter: it saves the text, photos and videos on your disk, with collections, tags, and import/export.</p>
 
 </td></tr>
 <tr><td width="50%" valign="top">
@@ -99,7 +99,7 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 
 </p>
 <p><img src="https://img.shields.io/badge/Kotlin-0E0B16?style=flat-square&logo=kotlin&logoColor=FFB000" alt="Kotlin"> <img src="https://img.shields.io/badge/LSPosed-0E0B16?style=flat-square&logo=android&logoColor=FFB000" alt="LSPosed"> <img src="https://img.shields.io/badge/Root-0E0B16?style=flat-square&logo=magisk&logoColor=FFB000" alt="Root"></p>
-<p><b>The problem:</b> WhatsApp voice notes sounded bad on Pixel phones.<br><b>What I built:</b> An LSPosed module with a configurable mic pre-boost. My first published project.</p>
+<p><b>The problem:</b> WhatsApp voice notes suffered from abnormally low microphone volume on affected Google Pixel devices, an issue that persisted across multiple Android versions without a reliable official fix.<br><b>What I built:</b> An LSPosed module that hooks into Android's AudioRecord pipeline at runtime, with configurable microphone gain (-6 to +12 dB), automatic gain control, dynamic compression, noise suppression and recording initialization safeguards. No APK patching or system file modifications. Fully reversible, tested on Pixel 8 running Android 15/16. Root required. My first published open-source project.</p>
 
 </td></tr>
 </table>
