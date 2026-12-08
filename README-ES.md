@@ -25,7 +25,7 @@
 
 Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo construyendo: si veo un problema, escribo la herramienta que lo resuelve — apps Android, scripts, bots y apps de escritorio. Casi todo lo que hago es open source, local y sin rastreo.
 
-> *"Si algo me gusta de programar es que, si hay un error, siempre es humano."*
+> *"Si te lo propones, puedes conseguirlo todo."*
 
 - **Cómo aprendo:** Práctica constante, teoría cuando hace falta y la IA como guía personal.
 - **Sistemas:** GNU/Linux · Windows · Android
@@ -245,8 +245,6 @@ Si alguna de mis herramientas te ha ahorrado tiempo, puedes invitarme a un café
 </p>
 
 </details>
-
-<p align="center"><sub><code>[WARN] Si encuentras un bug, es humano. Gracias por pasarte.</code></sub></p>
 
 <br/>
 
