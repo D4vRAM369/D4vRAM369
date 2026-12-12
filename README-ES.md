@@ -109,9 +109,10 @@ Hola, soy **D4vRAM**. Programador autodidacta con mente neurodivergente. Aprendo
 </table>
 
 <details open>
-<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+27 más</sub></summary>
+<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+28 más</sub></summary>
 <br>
 
+- **[Sinapsis](https://github.com/D4vRAM369/Sinapsis)** <img src="https://img.shields.io/github/stars/D4vRAM369/Sinapsis?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Juego de cartas y estrategia en tiempo real con 40 personajes inspirados en neurotransmisores: rompe la compuerta rival y activa sus receptores. Contra el bot o en salas online, en Web y Android, hecho con Godot. [Juégalo](https://d4vram.itch.io/sinapsis).
 - **[RiffClick](https://github.com/D4vRAM369/spicetify-riffclick)** <img src="https://img.shields.io/github/stars/D4vRAM369/spicetify-riffclick?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Extensión de Spicetify que abre la canción seleccionada en Spotriff desde el menú del clic derecho. En español e inglés, sin clave de API ni asistente en segundo plano.
 - **[SendWithMirlo para X](https://github.com/D4vRAM369/sendwithmirlo-for-x-twitter)** <img src="https://img.shields.io/github/stars/D4vRAM369/sendwithmirlo-for-x-twitter?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Módulo LSPatch/LSPosed que añade un botón "Enviar a Mirlo" al menú Compartir de X en Android y sincroniza los posts guardados con Mirlo de escritorio vía Syncthing.
 - **[InSalud](https://github.com/D4vRAM369/InSalud)** <img src="https://img.shields.io/github/stars/D4vRAM369/InSalud?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Plataforma ciudadana de defensa sanitaria en Gran Canaria (SCS): denuncia anónima, listado público por centro y guía legal hacia el organismo correcto, sin pedir nunca DNI ni Cl@ve. [Pruébala](https://insalud-lpgc.vercel.app).

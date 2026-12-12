@@ -105,9 +105,10 @@ Hi, I'm **D4vRAM**. Self-taught developer with a neurodivergent mind. I learn by
 </table>
 
 <details open>
-<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+27 more</sub></summary>
+<summary><code>ls -a ~/public-projects</code> &nbsp;<sub>+28 more</sub></summary>
 <br>
 
+- **[Sinapsis](https://github.com/D4vRAM369/Sinapsis)** <img src="https://img.shields.io/github/stars/D4vRAM369/Sinapsis?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Real-time card strategy game with 40 characters inspired by neurotransmitters: break the rival gate and activate its receptors. Against the bot or online rooms, on Web and Android, made with Godot. Spanish only for now. [Play it](https://d4vram.itch.io/sinapsis).
 - **[RiffClick](https://github.com/D4vRAM369/spicetify-riffclick)** <img src="https://img.shields.io/github/stars/D4vRAM369/spicetify-riffclick?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Spicetify extension that opens the selected Spotify track in Spotriff from the right-click menu. English and Spanish, no API key or background helper.
 - **[SendWithMirlo for X](https://github.com/D4vRAM369/sendwithmirlo-for-x-twitter)** <img src="https://img.shields.io/github/stars/D4vRAM369/sendwithmirlo-for-x-twitter?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — LSPatch/LSPosed module that adds a "Send to Mirlo" button to X's Android share sheet and syncs saved posts to Mirlo desktop via Syncthing.
 - **[InSalud](https://github.com/D4vRAM369/InSalud)** <img src="https://img.shields.io/github/stars/D4vRAM369/InSalud?style=flat-square&color=FFB000&labelColor=0E0B16" alt="stars"> — Civic health-advocacy platform for Gran Canaria (SCS): anonymous reports, a public list by health centre and legal guidance to the right body, never asking for ID or Cl@ve. [Try it](https://insalud-lpgc.vercel.app).
