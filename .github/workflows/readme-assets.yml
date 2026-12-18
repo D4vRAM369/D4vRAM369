@@ -1,0 +1,31 @@
+name: Refresh README assets
+
+on:
+  # Refresh stars, dates and licenses once a day
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/gen_assets.py"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate SVGs and README blocks
+        run: python3 scripts/gen_assets.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if something changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/readme README.md README-ES.md
+          git diff --cached --quiet || (git commit -m "chore: refresh README assets" && git push)
