@@ -325,14 +325,160 @@ def footer(lang):
             f'<g font-family="{MONO}">{"".join(b)}</g></svg>\n')
 
 
+# ── mobile strips ────────────────────────────────────────────────────────────
+# On a phone the 1000 px canvas shrinks to ~360 px and the text becomes unreadable. Each strip
+# gets a twin in assets/readme/m/ that the README serves through <picture media="(max-width)">.
+# Same width attribute as the desktop strip (HTML can't reflow), but drawn on a canvas scaled by
+# S, so text is ~2.4x bigger and every strip keeps a rendered height above GitHub's 24 px line.
+S = 0.42
+MW, MM = round(W * S), 20
+MHALF = MW // 2
+MHALF_X = {"l": MM, "r": 3}
+MHALF_CW = MHALF - MM - 3
+MCARD_W = round(CARD_W * S)
+
+
+def fit(x, y, s, size, fill, maxw, extra=""):
+    """Text squeezed with textLength only when it would overflow maxw."""
+    if tw(s, size) > maxw:
+        extra += f' textLength="{maxw}" lengthAdjust="spacingAndGlyphs"'
+    return t(x, y, s, size, fill, extra)
+
+
+def hero_m(lang, total, prof):
+    L = TXT[lang]
+    size, name = 44, "D4vRAM369"
+    adv, x0, y0 = size * ADV, MM, 112
+    full = adv * len(name)
+    steps = ";".join(str(round(adv * k, 1)) for k in range(len(name) + 1))
+    moves = ";".join(f"{round(adv * k - full, 1)} 0" for k in range(len(name) + 1))
+    b = [f'<path d="M10 0h{MW - 20}a10 10 0 0 1 10 10v18H0V10A10 10 0 0 1 10 0z" fill="#16111F"/>',
+         f'<rect y="28" width="{MW}" height="1" fill="{BORDER}"/>',
+         *(f'<circle cx="{16 + i * 12}" cy="14" r="4" fill="{c}"/>' for i, c in enumerate([BORDER, BORDER, AMBER])),
+         t(MW / 2, 18, "~ — README.md", 10, MUTED, 'text-anchor="middle"'),
+         t(x0, 54, "[  OK  ] Started open-source.service", 10, DIM),
+         f'<clipPath id="c"><rect x="{x0}" y="{y0 - size}" width="{full}" height="{size + 10}">'
+         f'<animate attributeName="width" values="{steps}" dur="1.6s" calcMode="discrete" fill="freeze"/></rect></clipPath>',
+         f'<text clip-path="url(#c)" x="{x0}" y="{y0}" font-size="{size}" font-weight="800" fill="{AMBER}" '
+         f'textLength="{full}" lengthAdjust="spacingAndGlyphs">{name}</text>',
+         f'<g><animateTransform attributeName="transform" type="translate" values="{moves}" dur="1.6s" '
+         f'calcMode="discrete" fill="freeze"/>'
+         f'<rect class="cur" x="{x0 + full + 4}" y="{y0 - 5}" width="{adv * 0.8}" height="6" fill="{TEXT}"/></g>']
+    y = 146
+    chars = int((MW - 2 * MM) / (13 * ADV))
+    for line in wrap(f"{L['tag1']} {L['tag2']}", chars):
+        b.append(t(x0, y, line, 13, TEXT))
+        y += 20
+    b.append(t(x0, y, L["tag3"], 13, AMBER))
+    x, y = x0, y + 16
+    for i, chip in enumerate(L["chips"]):
+        w = tw(chip, 11) + 16
+        if x + w > MW - MM:
+            x, y = x0, y + 28
+        b.append(f'<rect x="{x}" y="{y}" width="{w}" height="22" rx="4" fill="none" stroke="{AMBER if i == 0 else BORDER}"/>')
+        b.append(t(x + 8, y + 15, chip, 11, AMBER if i == 0 else MUTED))
+        x += w + 6
+    yb = y + 40
+    b.append(f'<rect y="{yb}" width="{MW}" height="30" fill="{AMBER}"/>')
+    b.append(f'<rect y="{yb}" width="66" height="30" fill="#16111F"/>')
+    b.append(t(10, yb + 20, "NORMAL", 11, AMBER, 'font-weight="700"'))
+    seg = f"{total} {L['count']} │ ★ {prof['stars']} │ {prof['followers']} {L['followers']}"
+    b.append(fit(76, yb + 20, seg, 11, BG, MW - 86, 'font-weight="700"'))
+    style = (".cur{animation:b 1s steps(1) 1.8s infinite}@keyframes b{50%{opacity:0}}"
+             "@media (prefers-reduced-motion:reduce){.cur{animation:none}}")
+    return svg(MW, yb + 30, "".join(b), style)
+
+
+def cmd_m(c, args=""):
+    return svg(MW, 44, prompt_text(MM, 29, c, args, 14))
+
+
+def card_m(lang, k, title, info):
+    sw, cx = CARD_STRIPS[k % 3]
+    sw, cx = round(sw * S), round(cx * S)
+    months = TXT[lang]["months"].split()
+    y, m = info["pushed"][:4], int(info["pushed"][5:7])
+    x = cx + 8
+    b = [f'<rect x="{cx + 0.5}" y="0.5" width="{MCARD_W - 1}" height="78" rx="6" fill="{PANEL}" stroke="{BORDER}"/>',
+         fit(x, 26, title, 13, TEXT, MCARD_W - 16, 'font-weight="700"'),
+         t(x, 48, f"★ {info['stars']}", 12, AMBER if info["stars"] else DIM),
+         t(x, 66, f"{months[m - 1]} {y}", 11, DIM)]
+    return svg(sw, 90, "".join(b))
+
+
+def tree_half_m(side, name="", stars=None, head=False, last=False):
+    x0 = MHALF_X[side]
+    if head:
+        return svg(MHALF, 38, t(x0, 27, f"{name}/", 14, AMBER, 'font-weight="700"'))
+    b = []
+    if name:
+        b.append(t(x0, 20, "└─" if last else "├─", 13, BRANCH))
+        b.append(fit(x0 + 22, 20, name, 13, SOFT, MHALF_CW - 22))
+        if not last:
+            b.append(t(x0, 38, "│", 13, BRANCH))
+        b.append(t(x0 + 22, 37, f"★ {stars}", 11, AMBER if stars else DIM))
+    return svg(MHALF, 44, "".join(b))
+
+
+def panel_lines_m(lines, cta=None):
+    chars = int((MHALF_CW - 20) / (12 * ADV))
+    out = [(part, col) for s, col in lines for part in wrap(s, chars)]
+    return out, (wrap(cta, chars) if cta else [])
+
+
+def panel_half_m(side, title, lines, accent, cta, H):
+    x0 = MHALF_X[side]
+    b = [f'<rect x="{x0 + 0.5}" y="6.5" width="{MHALF_CW - 1}" height="{H - 13}" rx="6" fill="none" stroke="{accent}"/>',
+         prompt_text(x0 + 10, 32, title, "", 12)]
+    y = 56
+    for s, col in lines:
+        b.append(t(x0 + 10, y, s, 12, col))
+        y += 18
+    if cta:
+        h = 18 * len(cta) + 8
+        b.append(f'<rect x="{x0 + 10}" y="{y - 6}" width="{MHALF_CW - 20}" height="{h}" rx="4" fill="{AMBER}"/>')
+        for i, s in enumerate(cta):
+            b.append(t(x0 + 16, y + 10 + i * 18, s, 12, BG, 'font-weight="700"'))
+    return svg(MHALF, H, "".join(b))
+
+
+def panel_h_m(lines, cta):
+    return 56 + 18 * len(lines) + (18 * len(cta) + 10 if cta else 0) + 14
+
+
+def grid_m(weeks):
+    weeks = weeks[-26:]  # half a year fits a phone; a full year would be 5 px cells
+    cell, g = 11, 3
+    pal = ["#1A1424", "#3A2A10", "#7A5300", "#B87F00", AMBER]
+    ox = (MW - (len(weeks) * (cell + g) - g)) / 2
+    b = [f'<rect x="{ox + wi * (cell + g)}" y="{4 + di * (cell + g)}" width="{cell}" height="{cell}" rx="2" fill="{pal[v]}"/>'
+         for wi, w in enumerate(weeks) for di, v in enumerate(w)]
+    return svg(MW, 4 + 7 * (cell + g) + 10, "".join(b))
+
+
+def footer_m(lang):
+    H = 100
+    warn, url = TXT[lang]["warn"].split(" → ")
+    b = [t(MM, 30, "[WARN]", 12, "#FF5C5C", 'font-weight="700"'),
+         t(MM + 54, 30, f"{warn} →", 12, MUTED),
+         t(MM, 50, url, 12, DIM),
+         t(MM, 76, '"One day at a time" — 2Pac', 12, MUTED)]
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{MW}" height="{H}" viewBox="0 0 {MW} {H}">'
+            f'<path d="M0 0h{MW}v{H - 10}a10 10 0 0 1-10 10H10A10 10 0 0 1 0 {H - 10}z" fill="{BG}"/>'
+            f'<g font-family="{MONO}">{"".join(b)}</g></svg>\n')
+
+
 # ── README panel (between the markers) ───────────────────────────────────────
 START, END = "<!-- panel:start -->", "<!-- panel:end -->"
+MOBILE = "(max-width: 640px)"
 
 
 def img(src, width, alt, href=None):
     # align="top" + no whitespace: strips touch. Every strip is >= 40 px tall so it stays taller than
     # GitHub's 24 px line height down to ~600 px wide; a shorter strip would show a white seam.
-    tag = f'<img src="assets/readme/{src}" width="{width}" align="top" alt="{escape(alt)}">'
+    # Below 640 px the <source> swaps in the m/ twin (bigger text, taller strip).
+    tag = (f'<picture><source media="{MOBILE}" srcset="assets/readme/m/{src}">'
+           f'<img src="assets/readme/{src}" width="{width}" align="top" alt="{escape(alt)}"></picture>')
     return f'<a href="{href}">{tag}</a>' if href else tag
 
 
@@ -372,26 +518,41 @@ def main():
     repos = [f[1] for f in FEATURED] + [r for blk in TREE for _, items in blk for _, r in items]
     info = fetch(repos, offline)
     prof = fetch_profile(offline)
-    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "m").mkdir(parents=True, exist_ok=True)
     files = {}
+    stack = [("Kotlin · Compose · Python · TypeScript", SOFT), ("Rust · Bash · Java · HTML/CSS", SOFT),
+             ("Tauri · Svelte · Electron · React · Godot", SOFT), ("SQLite · Room · Supabase · Git", SOFT),
+             ("ai: Claude · Codex · OpenCode", AMBER)]
+    # mobile stack/hire sit side by side: both get the height of the tallest one (no white gap)
+    m_stack = panel_lines_m(stack)
+    m_hire = {lang: panel_lines_m([(f"· {s}", SOFT) for s in TXT[lang]["hire"]], TXT[lang]["hire_cta"])
+              for lang in TXT}
+    m_h = max(panel_h_m(*x) for x in [m_stack, *m_hire.values()])
     for lang in TXT:
         files[f"hero-{lang}.svg"] = hero(lang, len(repos), prof)
+        files[f"m/hero-{lang}.svg"] = hero_m(lang, len(repos), prof)
         files[f"footer-{lang}.svg"] = footer(lang)
+        files[f"m/footer-{lang}.svg"] = footer_m(lang)
         files[f"hire-{lang}.svg"] = panel_half("r", "./hire-me", [(f"· {s}", SOFT) for s in TXT[lang]["hire"]],
                                                AMBER, TXT[lang]["hire_cta"])
-        for k, (slug, repo, title, stack, desc) in enumerate(FEATURED):
-            files[f"card-{slug}-{lang}.svg"] = card(lang, k, title, stack, desc[lang], info[repo])
-    files["stack.svg"] = panel_half("l", "cat stack.txt", [
-        ("Kotlin · Compose · Python · TypeScript", SOFT), ("Rust · Bash · Java · HTML/CSS", SOFT),
-        ("Tauri · Svelte · Electron · React · Godot", SOFT), ("SQLite · Room · Supabase · Git", SOFT),
-        ("ai: Claude · Codex · OpenCode", AMBER)], BORDER)
-    files["cmd-featured.svg"] = cmd("ls ~/projects", "--featured")
-    files["cmd-tree.svg"] = cmd("tree ~/public-projects", "-L 1")
-    files["cmd-grid.svg"] = cmd("./contributions", "--last-year")
+        files[f"m/hire-{lang}.svg"] = panel_half_m("r", "./hire-me", *m_hire[lang][:1], AMBER, m_hire[lang][1], m_h)
+        for k, (slug, repo, title, stack_, desc) in enumerate(FEATURED):
+            files[f"card-{slug}-{lang}.svg"] = card(lang, k, title, stack_, desc[lang], info[repo])
+            files[f"m/card-{slug}-{lang}.svg"] = card_m(lang, k, title, info[repo])
+    files["stack.svg"] = panel_half("l", "cat stack.txt", stack, BORDER)
+    files["m/stack.svg"] = panel_half_m("l", "cat stack.txt", m_stack[0], BORDER, None, m_h)
+    for name, c, a, ma in (("featured", "ls ~/projects", "--featured", "--featured"),
+                           ("tree", "tree ~/public-projects", "-L 1", "-L 1"),
+                           ("grid", "./contributions", "--last-year", "--last-6-months")):
+        files[f"cmd-{name}.svg"] = cmd(c, a)
+        files[f"m/cmd-{name}.svg"] = cmd_m(c, ma)
     files["spacer.svg"] = spacer()
+    files["m/spacer.svg"] = svg(MW, 40, "")  # >= 24 px rendered down to 320 px screens
     files["grid.svg"] = grid(prof["weeks"])
-    files["tree-blank-l.svg"] = tree_half("l")
-    files["tree-blank-r.svg"] = tree_half("r")
+    files["m/grid.svg"] = grid_m(prof["weeks"])
+    for side in "lr":
+        files[f"tree-blank-{side}.svg"] = tree_half(side)
+        files[f"m/tree-blank-{side}.svg"] = tree_half_m(side)
 
     # tree rows: header pair, then item pairs (blank half where a column is shorter)
     tree_rows = []
@@ -402,6 +563,7 @@ def main():
         for side, (group, _) in zip("lr", (left, right)):
             fname = f"tree-head-{group.replace('+', '-')}.svg"
             files[fname] = tree_half(side, group, head=True)
+            files[f"m/{fname}"] = tree_half_m(side, group, head=True)
             pair.append(img(fname, "50%", f"{group}/"))
         tree_rows.append("".join(pair))
         for k in range(max(len(left[1]), len(right[1]))):
@@ -411,13 +573,15 @@ def main():
                     name, repo = items[k]
                     fname = f"tree-{repo.lower()}.svg"
                     files[fname] = tree_half(side, name, info[repo]["stars"], last=k == len(items) - 1)
+                    files[f"m/{fname}"] = tree_half_m(side, name, info[repo]["stars"], last=k == len(items) - 1)
                     pair.append(img(fname, "50%", name, gh(repo)))
                 else:
                     pair.append(img(f"tree-blank-{side}.svg", "50%", ""))
             tree_rows.append("".join(pair))
 
-    for old in OUT.glob("*.svg"):
+    for old in [*OUT.glob("*.svg"), *OUT.glob("m/*.svg")]:
         old.unlink()
+    assert all(f"m/{f}" in files for f in files if not f.startswith("m/")), "every strip needs a mobile twin"
     for fname, content in files.items():
         ET.fromstring(content)  # self-check: every SVG must be valid XML
         (OUT / fname).write_text(content, encoding="utf-8")
